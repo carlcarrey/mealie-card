@@ -59,7 +59,7 @@ Displays a Mealie shopping list to check off, add to and clean up.
 - 👩‍🍳 **Cooking Mode** - Follow a recipe one step at a time from the recipe dialog (chef hat button), with the ingredients used by each step scaled to the chosen servings, ingredients to check off, swipe navigation, timers detected in the step text or set by hand that keep running after the dialog is closed and ring when done, and a screen that stays awake
 - 🔗 **Open in Mealie** - Optionally open recipes in the Mealie web interface, either embedded in the card or in a new browser tab
 - 🎨 **Visual Editor** - Full configuration via Home Assistant's graphical interface
-- 🌐 **Multilingual** - Support for EN/FR/FR-CA/FR-BE/DE/ES/IT/NL/PL/PT/PT-BR/DA/RO/SV (14 languages), with a per-card `language` option for regional variants Home Assistant doesn't offer
+- 🌐 **Multilingual** - Support for EN/FR/FR-CA/FR-BE/DE/ES/IT/NL/PL/PT/PT-BR/DA/RO/SV/ZH-CN (15 languages), with a per-card `language` option for regional variants Home Assistant doesn't offer
 
 
 ## Installation
