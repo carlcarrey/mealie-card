@@ -12,6 +12,7 @@ import * as pt_br from '../translations/pt-BR.json';
 import * as pt from '../translations/pt.json';
 import * as ro from '../translations/ro.json';
 import * as sv from '../translations/sv.json';
+import * as zh_cn from '../translations/zh-CN.json';
 
 const DEFAULT_LANG = 'en';
 
@@ -32,6 +33,9 @@ const languages: Record<string, TranslationTree> = {
   pt,
   ro,
   sv,
+  'zh-Hans': zh_cn,
+  'zh-CN': zh_cn,
+  zh: zh_cn,
 };
 
 function getTranslation(key: string, lang: string): string | undefined {
